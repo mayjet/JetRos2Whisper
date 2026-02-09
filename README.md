@@ -1,16 +1,3 @@
-了解。
-目的は **① README を実用レベルに全面改訂** と **② Jetson での Git 初期設定ガイド** ですね。
-そのまま GitHub に上げて使える品質でまとめます。
-
----
-
-# ✅ 改訂版 README.md（そのまま使える完全版）
-
-以下を **丸ごと置き換えてOK** です。
-
----
-
-```markdown
 # JetRos2Whisper
 
 Jetson Orin 向け  
